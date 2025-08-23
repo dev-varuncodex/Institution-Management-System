@@ -1,11 +1,29 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import "./Navbar.css";
 
 const Navbar = () => {
+  const location = useLocation();
+  const isLoginPage = location.pathname === "/login";
+
+  const defaultLogo = "src/assets/logo.png";      // Normal logo
+  const loginLogo = "src/assets/logo-white.png";  // Logo for login page
+
   return (
-    <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm py-3">
+    <nav
+      className={`navbar navbar-expand-lg ${
+        isLoginPage ? "transparent-navbar" : "navbar-light bg-light shadow-sm"
+      } py-3`}
+    >
       <div className="container">
-          <img src= 'src/assets/logo.png' alt="Eagle Academy Logo" />
+        {/* Logo */}
+        <img
+          src={isLoginPage ? loginLogo : defaultLogo}
+          alt="Eagle Academy Logo"
+          className="navbar-logo"
+        />
+
+        {/* Mobile Menu Button */}
         <button
           className="navbar-toggler"
           type="button"
@@ -18,13 +36,14 @@ const Navbar = () => {
           <span className="navbar-toggler-icon"></span>
         </button>
 
+        {/* Navigation Links */}
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto fw-semibold">
             <li className="nav-item">
               <Link className="nav-link" to="/">HOME</Link>
             </li>
 
-            {/* DROPDOWN MENU */}
+            {/* Dropdown Menu */}
             <li className="nav-item dropdown">
               <a
                 className="nav-link dropdown-toggle"
@@ -37,21 +56,11 @@ const Navbar = () => {
                 COURSES
               </a>
               <ul className="dropdown-menu" aria-labelledby="coursesDropdown">
-                <li>
-                  <Link className="dropdown-item" to="/courses/python">Python Django</Link>
-                </li>
-                <li>
-                  <Link className="dropdown-item" to="/courses/mern">MERN Stack</Link>
-                </li>
-                <li>
-                  <Link className="dropdown-item" to="/courses/digital-marketing">Digital Marketing</Link>
-                </li>
-                <li>
-                  <Link className="dropdown-item" to="/courses/flutter">Flutter</Link>
-                </li>
-                <li>
-                  <Link className="dropdown-item" to="/courses/cybersecurity">Cybersecurity</Link>
-                </li>
+                <li><Link className="dropdown-item" to="/courses/python">Python Django</Link></li>
+                <li><Link className="dropdown-item" to="/courses/mern">MERN Stack</Link></li>
+                <li><Link className="dropdown-item" to="/courses/digital-marketing">Digital Marketing</Link></li>
+                <li><Link className="dropdown-item" to="/courses/flutter">Flutter</Link></li>
+                <li><Link className="dropdown-item" to="/courses/cybersecurity">Cybersecurity</Link></li>
               </ul>
             </li>
 
@@ -62,7 +71,7 @@ const Navbar = () => {
               <Link className="nav-link" to="/contact">CONTACT US</Link>
             </li>
             <li className="nav-item">
-              <Link className="nav-link" to="#">LOGIN</Link>
+              <Link className="nav-link" to="/login">LOGIN</Link>
             </li>
           </ul>
         </div>

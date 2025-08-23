@@ -88,7 +88,7 @@ const Contact = ({ selectedLanguage }) => {
 
           <div className="form-row">
             {/* DROPDOWN FOR COURSES */}
-            <select className="select-course" required>
+            <select className="select-course" required >
               <option value="">{lang.selectCourse}</option>
               {lang.courses.map((course, index) => (
                 <option key={index} value={course}>

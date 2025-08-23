@@ -13,7 +13,7 @@ function Footer({ onLanguageChange }) {
         <Row>
           <Col className="footer-column mb-4">
             <h4>Get to Know Us</h4>
-            <a href="#">About Eagle Academy</a>
+            <a href="/about">About Eagle Academy</a>
           </Col>
           <Col className="footer-column mb-4">
             <h4>Connect with Us</h4>
@@ -22,7 +22,7 @@ function Footer({ onLanguageChange }) {
           </Col>
           <Col className="footer-column mb-4">
             <h4>Login / SignUp</h4>
-            <a href="#">Your Account</a>
+            <a href="/login">Your Account</a>
           </Col>
           <Col className="footer-column mb-4">
             <h4>Customer Care</h4>

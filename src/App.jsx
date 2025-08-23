@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import Courses from "./pages/Courses";
 import About from "./pages/About";  // ✅ Import About Page
 import Contact from "./pages/Contact";
+import Login from "./pages/Login";
 
 const App = () => {
   // State for language selection (English / Hindi)
@@ -41,6 +42,12 @@ const App = () => {
           path="/contact"
           element={<Contact selectedLanguage={selectedLanguage} />}
         />
+
+        {/* Login Page */}
+        <Route
+          path="/login" 
+          element={<Login selectedLanguage={selectedLanguage} />} />
+
       </Routes>
 
       {/* Footer with Language Selector */}

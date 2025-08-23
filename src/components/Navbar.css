@@ -1,0 +1,27 @@
+/* Transparent Navbar for Login Page */
+.transparent-navbar {
+  background: transparent !important;
+  box-shadow: none !important;
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+/* Make login page nav links visible */
+.transparent-navbar .nav-link {
+  color: #fff !important;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.transparent-navbar .nav-link:hover {
+  color: #ffb23f !important;
+}
+
+/* Logo Styling */
+.navbar-logo {
+  height: 55px;
+  object-fit: contain;
+}
