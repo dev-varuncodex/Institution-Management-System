@@ -73,6 +73,15 @@ const Navbar = () => {
             <li className="nav-item">
               <Link className="nav-link" to="/login">LOGIN</Link>
             </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/student">STUDENT</Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/teacher">TEACHER</Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/admin">ADMIN</Link>
+            </li>
           </ul>
         </div>
       </div>
