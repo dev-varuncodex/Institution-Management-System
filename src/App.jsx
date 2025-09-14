@@ -4,9 +4,13 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Courses from "./pages/Courses";
-import About from "./pages/About";  // ✅ Import About Page
+import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Login from "./pages/Login";
+import StudentDashboard from "./pages/StudentDashboard";
+import TeacherDashboard from "./pages/TeacherDashboard";
+import AdminDashboard from "./pages/AdminDashboard";
+import CreateUser from "./pages/CreateUser";
 
 const App = () => {
   // State for language selection (English / Hindi)
@@ -47,6 +51,26 @@ const App = () => {
         <Route
           path="/login" 
           element={<Login selectedLanguage={selectedLanguage} />} />
+
+        {/* student Page */}
+        <Route
+          path="/student" 
+          element={<StudentDashboard selectedLanguage={selectedLanguage} />} />
+          
+        {/* Teacher Page */}
+        <Route
+          path="/teacher" 
+          element={<TeacherDashboard selectedLanguage={selectedLanguage} />} />
+          
+        {/* Admin Page */}
+        <Route
+          path="/admin" 
+          element={<AdminDashboard selectedLanguage={selectedLanguage} />} />
+
+        {/* UserCreation Page */}
+        <Route
+          path="/create-user" 
+          element={<CreateUser selectedLanguage={selectedLanguage} />} />
 
       </Routes>
 
